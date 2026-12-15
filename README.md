@@ -1,70 +1,40 @@
-
-# 💫 Hi 👋, I'm Soheet Patil
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
-
-Email Me 👉 ✉️ **soheetp@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
-* 🔭 **I’m currently working on:** Frontend Web Development and Cybersecurity Projects
-* 🌱 **I’m currently learning:** React.js, Ethical Hacking, and Cybersecurity Fundamentals
-* 👯 **I’m looking to collaborate on:** Web Development, Open Source, and Cybersecurity Projects
-* 🤔 **I’m looking for help with:** Advanced Cybersecurity Concepts and Secure Web Applications
-* 💬 **Ask me about:** Frontend Development, Cybersecurity, Ethical Hacking, HTML, CSS, JavaScript, and Tech Support
-* 📫 **How to reach me:** soheetp@gmail.com
-* ⚡ Fun fact: I turn coffee into code and ideas into projects
-
-
-
-## 🌐 Socials:
-<div align="left">
-  <a href="https://codepen.io/Soheet-Patil" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/codepen/default.svg" width="52" height="40" alt="codepen logo"  />
-  </a>
-  <a href="https://www.instagram.com/soheet__/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="mailto:soheetp@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-# 💻 Tech Stack:
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
-
-
-###
-<!-- Snake Game Repo View -->
-
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+<!-- hero: monochrome ASCII portrait (types in) beside the extruded 3d ascii
+     wordmark (wipes in left-to-right, then rocks on its vertical axis).
+     widths are picked so both panels land at the same height.
+     portrait: python scripts/prep_photo.py <photo> && python scripts/make_ascii_svg.py
+     wordmark: python scripts/make_wordmark_svg.py --mode rock -->
+
+<h3><code>Soheetpatil@github ~ $ whoami</code></h3>
+
+<table>
+<tr>
+<td valign="top"><img src="./avi-ascii.svg" width="370" alt="Soheet — ASCII portrait" /></td>
+<td valign="top"><img src="./wordmark.svg" width="490" alt="Soheet — 3D ASCII wordmark" /></td>
+</tr>
+</table>
+
+<br>
+<br>
+
+<!-- animated contribution graph: real data, boxes reveal cell by cell
+     (regenerated daily by .github/workflows/update-profile-art.yml) -->
+
+<h3><code>Soheetpatil@github ~ $ ./contributions.sh</code></h3>
+
+<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph — auto-refreshed daily" />
+
+<br>
+<br>
+
+<h3><code>Soheetpatil@github ~ $ ./links.sh</code></h3>
+
+<p><b>Soheet — Frontend Developer · Cybersecurity Enthusiast · Passionate about Web Development &amp; Security</b></p>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-soheet.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://soheet.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soheet%20Patil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soheet-patil-a5ab53414/)
+
+<br>
+
 </div>
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Soheetpatil&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Soheetpatil&theme=tokyonight&hide_border=false)<br/>
-
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Soheetpatil&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Soheetpatil&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=Soheetpatil&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
