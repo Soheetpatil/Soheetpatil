@@ -35,7 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # ---- geometry / grid ------------------------------------------------------
 COLS = int(os.environ.get("WORDMARK_COLS", 92))
 ROWS = 0               # derived from the art -- see fit()
-ROW_MARGIN = int(os.environ.get("WORDMARK_ROW_MARGIN", 3))
+ROW_MARGIN = int(os.environ.get("WORDMARK_ROW_MARGIN", 5))
 CELL_W = 4.9
 CELL_H = 8.6
 
@@ -55,12 +55,13 @@ if not os.path.exists(DEFAULT_FONT):
 
 FONT_PATH = os.environ.get("WORDMARK_FONT", DEFAULT_FONT)
 FONT_INDEX = int(os.environ.get("WORDMARK_FONT_INDEX", DEFAULT_INDEX))   # face within a .ttc
-TEXT = os.environ.get("WORDMARK_TEXT", "SOH\nEET")
+TEXT = os.environ.get("WORDMARK_TEXT", "SOHEET")
 
 MASK_H = 320           # glyph raster height in mask px (drives voxel density)
-TRACKING = 0.18        # extra letter-spacing, in em. keeps letters clearly separated
+TRACKING = 0.17        # extra letter-spacing, in em. keeps letters clearly separated
 LINE_GAP = 1.20        # baseline-to-baseline, in cap heights (multi-line TEXT only)
 DEPTH_FRAC = 0.18      # extrusion depth (leaner depth keeps counters and strokes legible)
+STRETCH = float(os.environ.get("WORDMARK_STRETCH", 3.8))   # >1 makes letters taller (single-line words)
 TILT_DEG = float(os.environ.get("WORDMARK_TILT", 3.0))
 CAM_DIST = 6.0         # camera distance in world units (1.0 == wordmark width)
 FOCAL = 4.15
@@ -118,6 +119,8 @@ def build_shell():
         for ch in s:                                      # glyph by glyph, for tracking
             d.text((pen, base), ch, font=font, fill=255)
             pen += font.getlength(ch) + track
+    if STRETCH != 1.0:
+        img = img.resize((img.width, int(img.height * STRETCH)), Image.LANCZOS)
     mask = np.array(img) > 127
     xs_any = np.nonzero(mask.any(0))[0]
     ys_any = np.nonzero(mask.any(1))[0]
